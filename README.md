@@ -42,3 +42,5 @@ reproducible from the same sources.
 
 Changing any file of a plugin changes the SHA-256: the app has to be built again with it. Never replace the asset of a
 release that is already out.
+
+Free to use. Re-uploading or reselling it is not permitted. No open-source license applies to it.
